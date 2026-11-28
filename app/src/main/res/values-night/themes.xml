@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PersonalFiles" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/files_primary</item>
+        <item name="colorOnPrimary">@color/files_on_primary</item>
+        <item name="colorPrimaryContainer">@color/files_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/files_on_primary_container</item>
+        <item name="colorSecondaryContainer">@color/files_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/files_on_secondary_container</item>
+        <item name="android:windowBackground">@color/files_background</item>
+        <item name="android:statusBarColor">@color/files_background</item>
+        <item name="android:navigationBarColor">@color/files_surface_container</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

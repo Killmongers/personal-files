@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Files</string>
+    <string name="settings_title">Security &amp; Privacy</string>
+    <string name="search_hint">Search files &amp; folders</string>
+    <string name="tab_browse">Browse</string>
+    <string name="tab_files">Files</string>
+    <string name="tab_safe">Safe</string>
+    <string name="empty_folder">This folder is empty</string>
+    <string name="empty_vault">Safe Folder is empty.\nLong-press any file in Files to encrypt &amp; hide it here.</string>
+    <string name="empty_trash">Trash is empty</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="files_primary">#A8C7FA</color>
+    <color name="files_on_primary">#062E6F</color>
+    <color name="files_primary_container">#0842A0</color>
+    <color name="files_on_primary_container">#D3E3FD</color>
+
+    <color name="files_secondary_container">#004A77</color>
+    <color name="files_on_secondary_container">#C2E7FF</color>
+
+    <color name="files_background">#121316</color>
+    <color name="files_surface">#121316</color>
+    <color name="files_surface_container">#1E1F23</color>
+    <color name="files_surface_container_high">#2A2C32</color>
+    <color name="files_on_surface">#E3E3E3</color>
+    <color name="files_on_surface_variant">#9AA0A6</color>
+    <color name="files_outline">#3C4043</color>
+
+    <color name="files_banner_bg">#1F2A3C</color>
+    <color name="files_banner_text">#A8C7FA</color>
+
+    <color name="files_safe_green">#81C995</color>
+    <color name="files_warning_amber">#FDD663</color>
+    <color name="files_danger_red">#F28B82</color>
+
+    <color name="cat_folder">#8AB4F8</color>
+    <color name="cat_image">#81C995</color>
+    <color name="cat_video">#F28B82</color>
+    <color name="cat_audio">#D7AEFB</color>
+    <color name="cat_doc">#81C995</color>
+    <color name="cat_archive">#FDD663</color>
+    <color name="cat_apk">#80CBC4</color>
+</resources>

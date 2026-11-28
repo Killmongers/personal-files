@@ -1,0 +1,46 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Files for the ART/Dalvik VM
+*.class
+
+# Generated & build directories
+bin/
+gen/
+out/
+release/
+build/
+**/build/
+
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+.cxx/
+
+# Local configuration & secrets (do not commit SDK paths, API keys, or keystores)
+local.properties
+*.jks
+*.keystore
+.env
+.env.*
+
+# IntelliJ IDEA / Android Studio
+*.iml
+.idea/
+*.ipr
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+
+# ProGuard / R8 logs
+proguard/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+*~
